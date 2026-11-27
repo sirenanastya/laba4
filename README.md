@@ -1,8 +1,5 @@
 # geometric_lib
 
-[![linux](https://img.shields.io/badge/linux-passing-34D058?style=flat&logo=linux&logoColor=white)](https://github.com/sirenanastya/geometric_lib/actions/workflows/linux.yml)
-[![macos](https://img.shields.io/badge/macos-passing-34D058?style=flat&logo=apple&logoColor=white)](https://github.com/sirenanastya/geometric_lib/actions/workflows/macos.yml)
-[![windows](https://img.shields.io/badge/windows-passing-34D058?style=flat&logo=windows&logoColor=white)](https://github.com/sirenanastya/geometric_lib/actions/workflows/windows.yml)
 [![python](https://img.shields.io/badge/python-3-blue.svg)](https://www.python.org/)
 
 Библиотека для вычисления площади и периметра плоских фигур. У каждой фигуры свой модуль и две функции: `area` и `perimeter`. Сторонние пакеты не нужны. Число π берётся из `math.pi`.
@@ -123,7 +120,8 @@ square.perimeter(5)  # 20
 
 Площадь прямоугольника.
 
-- **a**, **b** — стороны.
+- **a** — сторона.
+- **b** — сторона.
 - **Возвращает** площадь. Формула: S = ab.
 
 ```python
@@ -136,7 +134,8 @@ rectangle.area(5, 3)  # 15
 
 Периметр прямоугольника.
 
-- **a**, **b** — стороны.
+- **a** — сторона.
+- **b** — сторона.
 - **Возвращает** периметр. Формула: P = 2(a + b).
 
 ```python
@@ -163,7 +162,9 @@ triangle.area(4, 3)  # 6.0
 
 Периметр треугольника.
 
-- **a**, **b**, **c** — стороны.
+- **a** — сторона.
+- **b** — сторона.
+- **c** — сторона.
 - **Возвращает** периметр. Формула: P = a + b + c.
 
 ```python
@@ -214,3 +215,4 @@ geometric_lib/
 - `bc70c33` — добавлена документация
 - `d078c8d` — добавлено описание формул
 - `8ba9aeb` — добавлены круг и квадрат
+
