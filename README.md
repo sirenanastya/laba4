@@ -187,7 +187,7 @@ python -m unittest tests.test_figures -v
 
 `tests/test_invalid_input.py` подаёт на вход строки. Часть тестов падает: библиотека не отклоняет такой ввод и в нескольких функциях возвращает строку. Для этой работы провал теста — результат, код фигур из-за него не исправляется.
 
-План тестирования и фактический вывод команд — в `docs/test_plan.md`.
+План тестирования и фактический вывод команд — в `tests/test_plan.md`.
 
 ## Структура
 
@@ -199,12 +199,10 @@ geometric_lib/
 ├── triangle.py
 ├── tests/
 │   ├── test_figures.py
-│   └── test_invalid_input.py
-├── .github/
-│   └── workflows/
-└── docs/
-    ├── README.md
-    └── test_plan.md
+│   ├── test_invalid_input.py
+│   └── test_plan.md
+└── .github/
+    └── workflows/
 ```
 
 ## История изменений
