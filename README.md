@@ -206,6 +206,7 @@ geometric_lib/
 │   └── test_plan.md
 └── .github/
     └── workflows/
+        └── main.yml
 ```
 
 ## История изменений
